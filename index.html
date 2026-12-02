@@ -307,7 +307,7 @@ $("unitF").addEventListener("click", () => setUnit("fahrenheit"));
 
 // Default city on first load
 run(async () => {
-  place = await findCity("London");
+  place = { name: "Delhi, India", lat: 28.6139, lon: 77.209 };
   await loadWeather();
 });
 </script>
