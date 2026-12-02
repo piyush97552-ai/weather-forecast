@@ -2,7 +2,10 @@
 
 A simple weather site built with plain HTML, CSS and JavaScript. No build step and no API key needed.
 
-**Features:** city search, "My location" button, current conditions, 24-hour and 7-day forecast, °C/°F toggle, and a background that changes with the weather.
+**Features:** city search, "My location" button, current conditions, 24-hour and 7-day forecast, °C/°F toggle, and a background that changes with the weather.![Uploading Screenshot 2026-12-02 173633.png…]()
+![Uploading Screenshot 2026-12-02 173624.png…]()
+![Uploading Screenshot 2026-12-02 173607.png…]()
+
 
 **Data:** [Open-Meteo](https://open-meteo.com) (free for non-commercial use).
 
